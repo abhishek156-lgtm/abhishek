@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.log
+
+# Local SQLite DB (Render filesystem is ephemeral anyway)
+*.db
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
